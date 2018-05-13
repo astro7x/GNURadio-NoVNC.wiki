@@ -17,8 +17,8 @@ GNURadio-NoVNC is both a HTML VNC client JavaScript library, it us noVNC Client 
 
 Running in Firefox before and after connecting:
 
-<img src="https://github.com/astro7x/GNURadio-NoVNC/blob/master/img/login.png" width=400>;
-<img src="https://github.com/astro7x/GNURadio-NoVNC/blob/master/img/connected.png" width=400>
+<img align="center" src="https://github.com/astro7x/GNURadio-NoVNC/blob/master/img/login.png" width=500>;
+<img align="center" src="https://github.com/astro7x/GNURadio-NoVNC/blob/master/img/connected.png" width=500>
 
 ### Browser Requirements
 
